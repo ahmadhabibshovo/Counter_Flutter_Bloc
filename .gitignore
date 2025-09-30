@@ -46,3 +46,5 @@ app.*.map.json
 icons
 /ios/Runner/Assets.xcassets
 /macos/Runner/Assets.xcassets
+config.bat
+node_modules
